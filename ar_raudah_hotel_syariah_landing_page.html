@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ar-Raudah Hotel Syariah | Paringin, Kabupaten Balangan</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Konfigurasi Kustom Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emeraldDeep: '#064e3b',
+                        emeraldDark: '#022c22',
+                        emeraldSoft: '#065f46',
+                        creamWarm: '#faf8f5',
+                        creamCard: '#f3efe8',
+                        goldSoft: '#c5a059',
+                        goldLight: '#dfc287',
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-creamWarm text-stone-800 font-sans antialiased selection:bg-emeraldDeep selection:text-white">
+
+    <!-- Navbar Sticky -->
+    <header class="sticky top-0 z-50 bg-creamWarm/95 backdrop-blur-md border-b border-stone-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#beranda" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-full bg-emeraldDeep text-goldLight flex items-center justify-center shadow-md group-hover:bg-emeraldDark transition-colors">
+                        <i class="fa-solid fa-moon text-lg"></i>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-serif font-bold text-lg sm:text-xl text-emeraldDeep leading-tight tracking-tight">Ar-Raudah</span>
+                        <span class="text-[11px] uppercase tracking-widest text-goldSoft font-semibold">Hotel Syariah</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#beranda" class="text-sm font-medium text-stone-700 hover:text-emeraldDeep transition-colors">Beranda</a>
+                    <a href="#tentang" class="text-sm font-medium text-stone-700 hover:text-emeraldDeep transition-colors">Tentang</a>
+                    <a href="#fasilitas" class="text-sm font-medium text-stone-700 hover:text-emeraldDeep transition-colors">Fasilitas</a>
+                    <a href="#kontak" class="text-sm font-medium text-stone-700 hover:text-emeraldDeep transition-colors">Lokasi & Kontak</a>
+                    <a href="#reservasi" class="px-5 py-2.5 rounded-full bg-emeraldDeep text-white text-sm font-medium hover:bg-emeraldDark transition-all shadow-md hover:shadow-lg flex items-center gap-2">
+                        <span>Pesan Sekarang</span>
+                        <i class="fa-solid fa-arrow-right text-xs text-goldLight"></i>
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-lg text-emeraldDeep hover:bg-emeraldDeep/10 transition-colors">
+                    <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-creamWarm border-t border-stone-200 shadow-lg">
+            <div class="px-4 py-5 space-y-3 flex flex-col">
+                <a href="#beranda" class="mobile-link px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 hover:bg-emeraldDeep/5 hover:text-emeraldDeep">Beranda</a>
+                <a href="#tentang" class="mobile-link px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 hover:bg-emeraldDeep/5 hover:text-emeraldDeep">Tentang</a>
+                <a href="#fasilitas" class="mobile-link px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 hover:bg-emeraldDeep/5 hover:text-emeraldDeep">Fasilitas</a>
+                <a href="#kontak" class="mobile-link px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 hover:bg-emeraldDeep/5 hover:text-emeraldDeep">Lokasi & Kontak</a>
+                <a href="#reservasi" class="mobile-link mt-2 w-full text-center px-5 py-3 rounded-full bg-emeraldDeep text-white text-sm font-medium shadow-md">
+                    Pesan Sekarang
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative bg-emeraldDark text-white overflow-hidden">
+        <!-- Latar Belakang Dekoratif / Overlay Gambar -->
+        <div class="absolute inset-0 opacity-20">
+            <img src="https://placehold.co/1920x1080/064e3b/c5a059?text=Ar-Raudah+Hotel+Syariah" 
+                 onerror="this.style.display='none'" 
+                 alt="Suasana Ar-Raudah Hotel Syariah" 
+                 class="w-full h-full object-cover">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-br from-emeraldDark via-emeraldDeep/95 to-emeraldDark/90"></div>
+        
+        <!-- Aksen Geometris Halus -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-goldSoft/10 blur-3xl"></div>
+        <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-emeraldSoft/20 blur-3xl"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
+            <div class="max-w-3xl">
+                <!-- Badge Rating Google -->
+                <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-goldSoft/40 mb-6">
+                    <div class="flex items-center text-goldLight text-sm">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <span class="text-xs sm:text-sm font-medium text-creamWarm tracking-wide">
+                        4.7/5 ★ <span class="text-stone-300">(83 Ulasan Google)</span>
+                    </span>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight text-white mb-6">
+                    Kenyamanan Menginap <span class="text-goldLight italic">Syariah</span> di Jantung Paringin, Balangan
+                </h1>
+                
+                <p class="text-base sm:text-lg text-stone-200 leading-relaxed mb-10 max-w-2xl">
+                    Temukan ketenangan beristirahat di lingkungan yang bersih, nyaman, dan ramah keluarga. Berlokasi strategis di Jl. Lingkar Timur, Paringin Kota, Kabupaten Balangan.
+                </p>
+
+                <!-- Tombol Aksi Utama -->
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="https://wa.me/6282156152190?text=Assalamu'alaikum%20Ar-Raudah%20Hotel%20Syariah,%20saya%20ingin%20bertanya%20mengenai%20ketersediaan%20kamar." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="px-7 py-3.5 rounded-full bg-goldSoft hover:bg-goldLight text-emeraldDark font-semibold text-sm sm:text-base transition-all shadow-lg flex items-center justify-center gap-2.5">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>Hubungi via WhatsApp</span>
+                    </a>
+                    <a href="#kontak" 
+                       class="px-7 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/30 font-medium text-sm sm:text-base transition-all flex items-center justify-center gap-2.5 backdrop-blur-sm">
+                        <i class="fa-solid fa-location-dot text-goldLight"></i>
+                        <span>Lihat Lokasi</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang & Keunggulan Syariah -->
+    <section id="tentang" class="py-16 sm:py-24 bg-creamWarm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Kolom Kiri: Teks Deskripsi -->
+                <div class="lg:col-span-5">
+                    <span class="text-xs font-bold uppercase tracking-widest text-goldSoft mb-2 block">Tentang Kami</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldDeep mb-5 leading-snug">
+                        Penginapan Tenang Berprinsip Syariah
+                    </h2>
+                    <p class="text-stone-600 leading-relaxed mb-6">
+                        Ar-Raudah Hotel Syariah hadir untuk memenuhi kebutuhan istirahat Anda selama berkunjung ke Kabupaten Balangan—baik untuk perjalanan dinas, kunjungan keluarga, maupun singgah dalam perjalanan lintas Kalimantan Selatan.
+                    </p>
+                    <div class="p-4 rounded-xl bg-creamCard border border-stone-200/80 flex items-start gap-3">
+                        <i class="fa-solid fa-circle-info text-goldSoft mt-1"></i>
+                        <p class="text-sm text-stone-600">
+                            <strong class="text-emeraldDeep">Informasi Tarif & Ketersediaan:</strong><br>
+                            Hubungi kami untuk ketersediaan & tarif terbaru sesuai kebutuhan menginap Anda.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Grid Keunggulan -->
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Kartu 1 -->
+                    <div class="p-6 rounded-2xl bg-white border border-stone-100 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-12 h-12 rounded-xl bg-emeraldDeep/10 text-emeraldDeep flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-mosque text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-lg font-bold text-emeraldDeep mb-2">Konsep Syariah</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed">Menjaga adab, ketenangan, dan kenyamanan bersama dengan aturan menginap yang ramah bagi keluarga dan tamu muslim.</p>
+                    </div>
+
+                    <!-- Kartu 2 -->
+                    <div class="p-6 rounded-2xl bg-white border border-stone-100 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-12 h-12 rounded-xl bg-emeraldDeep/10 text-emeraldDeep flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-sparkles text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-lg font-bold text-emeraldDeep mb-2">Bersih & Nyaman</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed">Perawatan kamar dan area bersama secara berkala untuk memastikan istirahat Anda terasa segar dan berkualitas.</p>
+                    </div>
+
+                    <!-- Kartu 3 -->
+                    <div class="p-6 rounded-2xl bg-white border border-stone-100 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-12 h-12 rounded-xl bg-emeraldDeep/10 text-emeraldDeep flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-people-roof text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-lg font-bold text-emeraldDeep mb-2">Ramah Keluarga</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed">Suasana tenang dan aman bagi Anda yang bepergian bersama pasangan halal, anak-anak, maupun rombongan keluarga.</p>
+                    </div>
+
+                    <!-- Kartu 4 -->
+                    <div class="p-6 rounded-2xl bg-white border border-stone-100 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-12 h-12 rounded-xl bg-emeraldDeep/10 text-emeraldDeep flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-route text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-lg font-bold text-emeraldDeep mb-2">Lokasi Strategis</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed">Akses mudah di jalur Jl. Lingkar Timur, Paringin Kota—dekat dengan pusat aktivitas Kabupaten Balangan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kategori Kamar & Fasilitas Umum (Sampel Visual) -->
+    <section id="fasilitas" class="py-16 sm:py-24 bg-white border-y border-stone-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-goldSoft mb-2 block">Akomodasi</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldDeep mb-3">
+                    Kategori Kamar & Fasilitas
+                </h2>
+                <p class="text-sm text-stone-500">
+                    *Kategori kamar di bawah ini bersifat <span class="font-semibold text-stone-700">Sampel Visual</span> — sesuaikan dengan tipe kamar asli saat publikasi.
+                </p>
+            </div>
+
+            <!-- Kartu Sampel Kamar -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- Standar -->
+                <div class="rounded-2xl overflow-hidden bg-creamWarm border border-stone-200 shadow-sm hover:shadow-lg transition-all flex flex-col">
+                    <div class="relative aspect-[16/10] bg-stone-200 overflow-hidden">
+                        <img src="https://placehold.co/640x400/064e3b/faf8f5?text=Kamar+Standar+(Sampel)" 
+                             alt="Sampel Kamar Standar" 
+                             class="w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-emeraldDark/85 text-goldLight text-[11px] font-medium backdrop-blur-sm">
+                            Sampel
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="font-serif text-xl font-bold text-emeraldDeep mb-2">Kamar Standar</h3>
+                        <p class="text-sm text-stone-600 mb-4 flex-1">
+                            Pilihan ideal untuk tamu individu atau perjalanan dinas singkat dengan suasana tenang dan nyaman.
+                        </p>
+                        <div class="pt-4 border-t border-stone-200 flex items-center justify-between">
+                            <span class="text-xs text-stone-500">Tarif terbaru via WA</span>
+                            <a href="#reservasi" onclick="selectRoom('Kamar Standar (Sampel)')" class="text-sm font-semibold text-emeraldDeep hover:text-goldSoft transition-colors">
+                                Tanya Ketersediaan →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Superior -->
+                <div class="rounded-2xl overflow-hidden bg-creamWarm border border-goldSoft/50 shadow-md hover:shadow-xl transition-all flex flex-col relative">
+                    <div class="relative aspect-[16/10] bg-stone-200 overflow-hidden">
+                        <img src="https://placehold.co/640x400/022c22/dfc287?text=Kamar+Superior+(Sampel)" 
+                             alt="Sampel Kamar Superior" 
+                             class="w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-goldSoft text-emeraldDark text-[11px] font-bold">
+                            Sampel
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="font-serif text-xl font-bold text-emeraldDeep mb-2">Kamar Superior</h3>
+                        <p class="text-sm text-stone-600 mb-4 flex-1">
+                            Ruang istirahat lebih lega dengan kenyamanan ekstra untuk pasangan atau masa inap lebih lama.
+                        </p>
+                        <div class="pt-4 border-t border-stone-200 flex items-center justify-between">
+                            <span class="text-xs text-stone-500">Tarif terbaru via WA</span>
+                            <a href="#reservasi" onclick="selectRoom('Kamar Superior (Sampel)')" class="text-sm font-semibold text-emeraldDeep hover:text-goldSoft transition-colors">
+                                Tanya Ketersediaan →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Keluarga -->
+                <div class="rounded-2xl overflow-hidden bg-creamWarm border border-stone-200 shadow-sm hover:shadow-lg transition-all flex flex-col">
+                    <div class="relative aspect-[16/10] bg-stone-200 overflow-hidden">
+                        <img src="https://placehold.co/640x400/065f46/faf8f5?text=Kamar+Keluarga+(Sampel)" 
+                             alt="Sampel Kamar Keluarga" 
+                             class="w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-emeraldDark/85 text-goldLight text-[11px] font-medium backdrop-blur-sm">
+                            Sampel
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="font-serif text-xl font-bold text-emeraldDeep mb-2">Kamar Keluarga</h3>
+                        <p class="text-sm text-stone-600 mb-4 flex-1">
+                            Dirancang untuk kebersamaan keluarga agar tetap bisa beristirahat dengan lapang dan nyaman.
+                        </p>
+                        <div class="pt-4 border-t border-stone-200 flex items-center justify-between">
+                            <span class="text-xs text-stone-500">Tarif terbaru via WA</span>
+                            <a href="#reservasi" onclick="selectRoom('Kamar Keluarga (Sampel)')" class="text-sm font-semibold text-emeraldDeep hover:text-goldSoft transition-colors">
+                                Tanya Ketersediaan →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fasilitas Umum Standar -->
+            <div class="bg-creamCard rounded-2xl p-6 sm:p-10 border border-stone-200/80">
+                <h3 class="font-serif text-xl font-bold text-emeraldDeep text-center mb-8">Fasilitas Umum Standar Hotel Syariah</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 text-center">
+                    <div class="flex flex-col items-center gap-3">
+                        <div class="w-12 h-12 rounded-full bg-white text-emeraldDeep shadow-sm flex items-center justify-center">
+                            <i class="fa-solid fa-wifi text-lg"></i>
+                        </div>
+                        <span class="text-sm font-medium text-stone-700">Akses Wi-Fi</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-3">
+                        <div class="w-12 h-12 rounded-full bg-white text-emeraldDeep shadow-sm flex items-center justify-center">
+                            <i class="fa-solid fa-snowflake text-lg"></i>
+                        </div>
+                        <span class="text-sm font-medium text-stone-700">Pendingin (AC)</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-3">
+                        <div class="w-12 h-12 rounded-full bg-white text-emeraldDeep shadow-sm flex items-center justify-center">
+                            <i class="fa-solid fa-square-parking text-lg"></i>
+                        </div>
+                        <span class="text-sm font-medium text-stone-700">Area Parkir</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-3">
+                        <div class="w-12 h-12 rounded-full bg-white text-emeraldDeep shadow-sm flex items-center justify-center">
+                            <i class="fa-solid fa-person-praying text-lg"></i>
+                        </div>
+                        <span class="text-sm font-medium text-stone-700">Mushola / Alat Sholat</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-3 col-span-2 sm:col-span-1">
+                        <div class="w-12 h-12 rounded-full bg-white text-emeraldDeep shadow-sm flex items-center justify-center">
+                            <i class="fa-solid fa-bell-concierge text-lg"></i>
+                        </div>
+                        <span class="text-sm font-medium text-stone-700">Layanan Resepsionis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ulasan & Kepercayaan -->
+    <section class="py-16 sm:py-20 bg-emeraldDeep text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(197,160,89,0.15),_transparent_50%)]"></div>
+        <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex justify-center gap-1.5 text-goldLight text-2xl mb-4">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <div class="font-serif text-4xl sm:text-5xl font-bold text-white mb-2">
+                4.7 <span class="text-2xl text-goldLight font-sans font-normal">/ 5</span>
+            </div>
+            <p class="text-stone-200 text-base sm:text-lg mb-8">
+                Berdasarkan <strong class="text-white">83 ulasan tamu</strong> di Google Maps
+            </p>
+            <a href="https://maps.app.goo.gl/P21n5WBVnCtkPKG3A" 
+               target="_blank" 
+               rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/10 hover:bg-white/20 border border-white/25 text-sm font-medium transition-all">
+                <i class="fa-brands fa-google text-goldLight"></i>
+                <span>Lihat Ulasan di Google Maps</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Form Cek Ketersediaan / Reservasi WhatsApp -->
+    <section id="reservasi" class="py-16 sm:py-24 bg-creamWarm">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-stone-200/80">
+                <div class="text-center mb-8">
+                    <span class="text-xs font-bold uppercase tracking-widest text-goldSoft mb-2 block">Reservasi Cepat</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-emeraldDeep mb-2">
+                        Cek Ketersediaan Kamar
+                    </h2>
+                    <p class="text-sm text-stone-600">
+                        Isi form singkat di bawah ini untuk langsung terhubung dengan admin kami via WhatsApp.
+                    </p>
+                </div>
+
+                <form id="whatsapp-form" class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                        <label for="guest-name" class="block text-sm font-medium text-stone-700 mb-1.5">Nama Lengkap</label>
+                        <input type="text" id="guest-name" required placeholder="Contoh: Ahmad Fauzi"
+                               class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-creamWarm/50 focus:outline-none focus:ring-2 focus:ring-emeraldDeep focus:border-transparent text-sm">
+                    </div>
+                    <div>
+                        <label for="room-type" class="block text-sm font-medium text-stone-700 mb-1.5">Tipe Kamar (Sampel)</label>
+                        <select id="room-type"
+                                class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-creamWarm/50 focus:outline-none focus:ring-2 focus:ring-emeraldDeep focus:border-transparent text-sm">
+                            <option value="Kamar Standar (Sampel)">Kamar Standar (Sampel)</option>
+                            <option value="Kamar Superior (Sampel)">Kamar Superior (Sampel)</option>
+                            <option value="Kamar Keluarga (Sampel)">Kamar Keluarga (Sampel)</option>
+                            <option value="Tanyakan Rekomendasi Kamar">Tanyakan Rekomendasi Kamar</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="check-in" class="block text-sm font-medium text-stone-700 mb-1.5">Tanggal Check-in</label>
+                        <input type="date" id="check-in" required
+                               class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-creamWarm/50 focus:outline-none focus:ring-2 focus:ring-emeraldDeep focus:border-transparent text-sm">
+                    </div>
+                    <div>
+                        <label for="check-out" class="block text-sm font-medium text-stone-700 mb-1.5">Tanggal Check-out</label>
+                        <input type="date" id="check-out" required
+                               class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-creamWarm/50 focus:outline-none focus:ring-2 focus:ring-emeraldDeep focus:border-transparent text-sm">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label for="guest-count" class="block text-sm font-medium text-stone-700 mb-1.5">Jumlah Tamu</label>
+                        <input type="number" id="guest-count" min="1" value="2" required
+                               class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-creamWarm/50 focus:outline-none focus:ring-2 focus:ring-emeraldDeep focus:border-transparent text-sm">
+                    </div>
+                    <div class="sm:col-span-2 pt-2">
+                        <button type="submit" 
+                                class="w-full py-3.5 px-6 rounded-full bg-emeraldDeep hover:bg-emeraldDark text-white font-semibold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-xl text-goldLight"></i>
+                            <span>Kirim Permintaan via WhatsApp</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lokasi & Kontak -->
+    <section id="kontak" class="py-16 sm:py-24 bg-white border-t border-stone-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-goldSoft mb-2 block">Hubungi Kami</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldDeep">
+                    Lokasi & Kontak
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Alamat -->
+                <div class="p-6 rounded-2xl bg-creamWarm border border-stone-200 flex flex-col justify-between">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-emeraldDeep text-goldLight flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-location-dot text-lg"></i>
+                        </div>
+                        <h3 class="font-serif text-lg font-bold text-emeraldDeep mb-2">Alamat Lengkap</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed mb-5">
+                            Jl. Lingkar Timur No. RT 13, Paringin Kota, Kec. Paringin, Kabupaten Balangan, Kalimantan Selatan 71614
+                        </p>
+                    </div>
+                    <a href="https://maps.app.goo.gl/P21n5WBVnCtkPKG3A" target="_blank" rel="noopener noreferrer"
+                       class="text-sm font-semibold text-emeraldDeep hover:text-goldSoft inline-flex items-center gap-1.5">
+                        Buka di Google Maps <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- WhatsApp -->
+                <div class="p-6 rounded-2xl bg-creamWarm border border-stone-200 flex flex-col justify-between">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-emeraldDeep text-goldLight flex items-center justify-center mb-4">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-lg font-bold text-emeraldDeep mb-2">Telepon / WhatsApp</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed mb-5">
+                            Hubungi kami langsung untuk reservasi, ketersediaan kamar, dan tarif terbaru:<br>
+                            <strong class="text-emeraldDeep text-base mt-1 inline-block">0821-5615-2190</strong>
+                        </p>
+                    </div>
+                    <a href="https://wa.me/6282156152190" target="_blank" rel="noopener noreferrer"
+                       class="text-sm font-semibold text-emeraldDeep hover:text-goldSoft inline-flex items-center gap-1.5">
+                        Chat WhatsApp Sekarang <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Instagram -->
+                <div class="p-6 rounded-2xl bg-creamWarm border border-stone-200 flex flex-col justify-between">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-emeraldDeep text-goldLight flex items-center justify-center mb-4">
+                            <i class="fa-brands fa-instagram text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-lg font-bold text-emeraldDeep mb-2">Instagram</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed mb-5">
+                            Ikuti informasi dan pembaruan terbaru dari Ar-Raudah Hotel Syariah di media sosial:<br>
+                            <strong class="text-emeraldDeep text-base mt-1 inline-block">@arraudahhotelsyariah</strong>
+                        </p>
+                    </div>
+                    <a href="https://www.instagram.com/arraudahhotelsyariah/" target="_blank" rel="noopener noreferrer"
+                       class="text-sm font-semibold text-emeraldDeep hover:text-goldSoft inline-flex items-center gap-1.5">
+                        Kunjungi Instagram <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Minimalis -->
+    <footer class="bg-emeraldDark text-stone-300 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex items-center justify-center gap-2 mb-3">
+                <i class="fa-solid fa-moon text-goldLight"></i>
+                <span class="font-serif font-bold text-white text-lg">Ar-Raudah Hotel Syariah</span>
+            </div>
+            <p class="text-xs text-stone-400 mb-3">
+                &copy; 2026 Ar-Raudah Hotel Syariah. Paringin, Kabupaten Balangan, Kalimantan Selatan.
+            </p>
+            <p class="text-[11px] text-stone-500 max-w-xl mx-auto border-t border-white/10 pt-3">
+                Disclaimer: Halaman ini merupakan desain sampel/mockup landing page menggunakan data publik dari Google Maps untuk keperluan presentasi.
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Interaktivitas -->
+    <script>
+        // Toggle Menu Mobile
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            }
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            });
+        });
+
+        // Pilih otomatis tipe kamar dari kartu sampel
+        function selectRoom(roomName) {
+            const roomSelect = document.getElementById('room-type');
+            if (roomSelect) {
+                roomSelect.value = roomName;
+            }
+        }
+
+        // Submit Form Reservasi ke WhatsApp
+        document.getElementById('whatsapp-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('guest-name').value.trim();
+            const room = document.getElementById('room-type').value;
+            const checkIn = document.getElementById('check-in').value;
+            const checkOut = document.getElementById('check-out').value;
+            const guests = document.getElementById('guest-count').value;
+
+            const message = 
+`Assalamu'alaikum Ar-Raudah Hotel Syariah,
+Saya ingin menanyakan ketersediaan kamar & tarif terbaru:
+
+- Nama: ${name}
+- Tipe Kamar: ${room}
+- Check-in: ${checkIn}
+- Check-out: ${checkOut}
+- Jumlah Tamu: ${guests} orang
+
+Mohon informasinya, terima kasih.`;
+
+            const waUrl = `https://wa.me/6282156152190?text=${encodeURIComponent(message)}`;
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+</html>
